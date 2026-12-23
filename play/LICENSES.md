@@ -3,5 +3,6 @@ All 3D models, textures, particle sprites, icons (inline SVG) and sounds (WebAud
 | Item | File | Author | License |
 |---|---|---|---|
 | Font "Fredoka" (600) | assets/fredoka-600.ttf | The Fredoka Project Authors | SIL OFL 1.1 (assets/OFL-Fredoka.txt) |
+| Font "Rackstar Digits" (600), only 0 to 9 | assets/rackstar-digits-600.ttf | Made from Fredoka with dev/tools/digits-font.py (all digits the same width) | SIL OFL 1.1 (assets/OFL-Fredoka.txt) |
 | three.js | bundled in js/game.js | three.js authors | MIT |
 | CrazyGames HTML5 SDK v3 | loaded from sdk.crazygames.com | CrazyGames | CrazyGames Developer Terms |
